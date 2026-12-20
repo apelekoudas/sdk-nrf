@@ -22,7 +22,7 @@ manifest:
       url-base: https://github.com/nrfconnect
     # Third-party repository sources:
     - name: zephyrproject
-      url-base: https://github.com/zephyrproject-rtos
+      url-base: https://github.com/apelekoudas
     - name: throwtheswitch
       url-base: https://github.com/ThrowTheSwitch
     - name: dragoon
@@ -58,6 +58,12 @@ manifest:
   # For 'userdata' fields in the projects area, please refer to:
   # https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/dm_code_base.html
   projects:
+    #TP added 02/2026 #
+    - name: usp_zephyr
+      path: modules/usp_zephyr
+      url: https://github.com/apelekoudas/usp_zephyr.git
+      revision: 3_4_3_nena_branch
+      import: true  
     # The Zephyr RTOS fork in the NCS, along with the subset of its
     # modules which NCS imports directly.
     #
@@ -65,7 +71,7 @@ manifest:
     # https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/zephyr/guides/modules.html
     - name: zephyr
       repo-path: sdk-zephyr
-      revision: ncs-v3.4.3
+      revision: 3_4_3_nena_branch
       import:
         # In addition to the zephyr repository itself, NCS also
         # imports the contents of zephyr/west.yml at the above
@@ -79,6 +85,7 @@ manifest:
         #
         # Please keep this list sorted alphabetically.
         name-allowlist:
+          - hal_stm32
           - canopennode
           - chre
           - cmsis
