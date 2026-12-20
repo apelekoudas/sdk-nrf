@@ -89,6 +89,7 @@ manifest:
         #
         # Please keep this list sorted alphabetically.
         name-allowlist:
+          - hal_stm32        
           - canopennode
           - chre
           - cmsis
