@@ -76,6 +76,7 @@ manifest:
         #
         # Please keep this list sorted alphabetically.
         name-allowlist:
+          - hal_stm32
           - TraceRecorderSource
           - canopennode
           - chre
