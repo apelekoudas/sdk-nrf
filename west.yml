@@ -62,7 +62,7 @@ manifest:
     - name: usp_zephyr
       path: modules/usp_zephyr
       url: https://github.com/apelekoudas/usp_zephyr.git
-      revision: 3_1_1_nena_branch
+      revision: 3_4_3_nena_branch
       import: true
 
 
